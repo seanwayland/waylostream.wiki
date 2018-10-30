@@ -1,7 +1,5 @@
 paypal purchases
 <br>
-stop unverified users from getting free credits  
-<br>
 upload tool for musicians
 <br>
 SQL injections and error checking 
@@ -11,5 +9,6 @@ https://www.paypal.com/us/webapps/mpp/referral/paypal-business-account
 https://www.paypal.com/us/brc/article/paypal-mass-payments 
 <br>
 playlists
+
 
 
