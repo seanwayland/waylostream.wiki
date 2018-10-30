@@ -1,5 +1,4 @@
-paypal purchases
-<br>
+
 upload tool for musicians
 <br>
 SQL injections and error checking 
