@@ -1,6 +1,6 @@
 paypal purchases
 <br>
-10 free credits 
+stop unverified users from getting free credits  
 <br>
 upload tool for musicians
 <br>
