@@ -1,5 +1,3 @@
-search album credits
-<br>
 paypal purchases
 <br>
 10 free credits 
