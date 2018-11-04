@@ -1,6 +1,15 @@
 
 upload tool for musicians
 <br>
+add error checking to upload album page 
+<br>
+does album exist ? 
+<br> 
+add image upload 
+<br> 
+increase size of credits page 
+<br>
+
 https://artisansweb.net/drag-drop-file-upload-using-javascript-php/
 <br>
 SQL injections and error checking 
