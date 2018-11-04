@@ -1,5 +1,7 @@
 
-upload tool for musicians
+delete album
+<br>
+edit album
 <br>
 add error checking to upload album page 
 <br>
