@@ -1,4 +1,7 @@
-
+date not working on artist creation 
+<br>
+image not working on artist creation
+<br>
 delete album
 <br>
 edit album
