@@ -1,6 +1,6 @@
-date not working on artist creation 
+display artist image in searches
 <br>
-image not working on artist creation
+data for artist and user . number of plays of song. number of plays of all songs by user .
 <br>
 delete album
 <br>
