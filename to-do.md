@@ -4,6 +4,8 @@ display artist image in searches
 <br>
 data for artist and user . number of plays of song. number of plays of all songs by user .
 <br>
+https://itsolutionstuff.com/post/php-and-mysql-login-with-google-account-exampleexample.html
+<br>
 delete album
 <br>
 edit album
