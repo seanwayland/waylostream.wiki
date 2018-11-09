@@ -1,4 +1,4 @@
-edit songs not changing data 
+a new stream needs to be created it cost of song changes 
 <br>
 edit data page 
 <br>
