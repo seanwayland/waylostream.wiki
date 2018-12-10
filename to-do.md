@@ -8,8 +8,7 @@ https://www.w3schools.com/howto/howto_js_popup_form.asp
 https://www.w3schools.com/howto/howto_js_autocomplete.asp
 <br>
 
-a new stream needs to be created it cost of song changes 
-<br>
+
 edit data page 
 <br>
 display artist image in searches
