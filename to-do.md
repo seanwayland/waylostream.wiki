@@ -1,5 +1,6 @@
 
-
+adding an artist does not add an artist to database !! 
+<br>
 
 add some javascript !! 
 <br>
