@@ -1,5 +1,7 @@
 
-adding an artist does not add an artist to database !! 
+first artist/album not appearing in searches ?? 
+<br>
+add "back to artist area page " 
 <br>
 
 add some javascript !! 
