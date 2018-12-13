@@ -1,4 +1,7 @@
-
+https://github.com/seanwayland/waylostream/blob/master/playSong.php
+<br>
+needs to check whether the file type is mp3 or wav from page call 
+<br>
 
 
 add some javascript !! 
