@@ -1,4 +1,4 @@
-remove ability to purchase 
+page to change all your prices . setCost.php is template  
 <br>
 
 add some javascript !! 
