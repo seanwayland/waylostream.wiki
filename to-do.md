@@ -1,3 +1,7 @@
+volume control !! 
+<br>
+takes too long to go back from play song page 
+<br>
 page to change all your prices . setCost.php is template  
 <br>
 echo want's to fix spaces
