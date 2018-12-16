@@ -1,5 +1,7 @@
 page to change all your prices . setCost.php is template  
 <br>
+echo want's to fix spaces
+<br>
 
 add some javascript !! 
 <br>
