@@ -1,6 +1,4 @@
-volume control !! 
-<br>
-takes too long to go back from play song page 
+edit album doesn't populate with current data 
 <br>
 page to change all your prices . setCost.php is template  
 <br>
